@@ -1,37 +1,32 @@
-# 🌾 Crop Recommendation System
+<p align="center"><img src="banner.svg" alt="Crop Recommendation System" width="100%"></p>
 
-> Recommends a crop from soil and weather values.
+<p align="center">
+Enter soil and weather values, and get a suitable crop with a confidence score.
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
+## ✨ Highlights
 
-| 📌 Info | Details |
-|---|---|
-| Type | Thesis project, Group 7 |
-| Department | CSE, European University of Bangladesh |
-| Team member | Shadot Hossan Riyad |
+🌱 Uses seven inputs: N, P, K, pH, temperature, humidity and rainfall<br>
+🗣️ Shows the crop name in English and Bangla<br>
+📊 Displays the prediction confidence
 
-## ✨ Features
-- Seven inputs: N, P, K, pH, temperature, humidity, rainfall
-- Crop name in English and Bangla
-- Prediction confidence score
+## 🛠️ Built With
 
-## 🙋 My Role
-- Trained the model
-- Wrote the code and built the Streamlit interface
-- Prepared the documentation
+Python  ·  Streamlit  ·  CatBoost  ·  scikit-learn
 
-AI tools were used as an assistant during development.
+## ▶️ Run Locally
 
-## ▶️ How to Run
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## 👥 Team
+
+Thesis project of **Group 7** (5 members), Department of CSE, European University of Bangladesh.
+
+**My contribution:** worked on model training, coding, the Streamlit interface and documentation, using AI tools as an assistant.
+
 ---
 
-## 👤 Author
-**Shadot Hossan Riyad**
-Support & QA Engineer · Dhaka, Bangladesh
-
-🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) · 💻 [GitHub](https://github.com/shadot-Riyad)
+<p align="center"><b>Shadot Hossan Riyad</b><br><a href="https://github.com/shadot-Riyad">GitHub</a>  ·  <a href="https://www.linkedin.com/in/shadot-riyad7">LinkedIn</a></p>
