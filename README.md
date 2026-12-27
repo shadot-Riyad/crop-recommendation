@@ -1,5 +1,7 @@
 <p align="center"><img src="banner.svg" alt="banner" width="100%"></p>
 
+<p align="center"><a href="https://crop-group7.streamlit.app/"><b>🔗 Try the live app</b></a></p>
+
 ## 🌱 About
 
 Choosing a crop depends on both the soil and the weather. This app takes seven values and suggests a crop, with the model's confidence in that answer. It was our thesis project.
@@ -14,11 +16,15 @@ Choosing a crop depends on both the soil and the weather. This app takes seven v
 
 Python, Streamlit, CatBoost and scikit-learn
 
-## ▶️ Run It Yourself
+## ▶️ Run It on Your Computer
+
+You need Python and Git. Type these in a terminal, one line at a time:
 
 ```bash
-pip install -r requirements.txt
-streamlit run app.py
+git clone https://github.com/shadot-Riyad/crop-recommendation.git
+cd crop-recommendation
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
 ## 👥 Team
