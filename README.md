@@ -1,50 +1,37 @@
 # 🌾 Crop Recommendation System
 
-A machine learning web app that recommends a suitable crop based on soil and weather conditions.
-This is the thesis project of **Group 7**, Department of CSE, European University of Bangladesh.
+> Recommends a crop from soil and weather values.
 
-## Features
-- Seven inputs, set with sliders
-- Recommended crop shown with its Bangla name
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
+
+| 📌 Info | Details |
+|---|---|
+| Type | Thesis project, Group 7 |
+| Department | CSE, European University of Bangladesh |
+| Team member | Shadot Hossan Riyad |
+
+## ✨ Features
+- Seven inputs: N, P, K, pH, temperature, humidity, rainfall
+- Crop name in English and Bangla
 - Prediction confidence score
 
-## Inputs
-| Input | Range |
-|---|---|
-| Nitrogen (N) | 0 – 150 |
-| Phosphorus (P) | 5 – 150 |
-| Potassium (K) | 5 – 210 |
-| Soil pH | 3.5 – 10.0 |
-| Temperature (°C) | 8 – 45 |
-| Humidity (%) | 14 – 100 |
-| Rainfall (mm) | 20 – 300 |
+## 🙋 My Role
+- Trained the model
+- Wrote the code and built the Streamlit interface
+- Prepared the documentation
 
-## Tech Stack
-Python, Streamlit, CatBoost, scikit-learn, NumPy
+AI tools were used as an assistant during development.
 
-## Project Structure
-```
-app.py                              # Streamlit app
-best_crop_recommendation_model.pkl  # Model, scaler and label encoder used by the app
-crop_recommendation_model.pkl       # Another saved model file (not loaded by app.py)
-requirements.txt                    # Python dependencies
-.devcontainer/                      # Dev container setup
-```
-
-## How to Run
+## ▶️ How to Run
 ```bash
-git clone https://github.com/shadot-Riyad/crop-recommendation.git
-cd crop-recommendation
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## My Role
-- Trained the crop recommendation model
-- Wrote the application code and built the Streamlit interface
-- Prepared the project documentation
+---
 
-AI tools were used as an assistant during development.
+## 👤 Author
+**Shadot Hossan Riyad**
+Support & QA Engineer · Dhaka, Bangladesh
 
-## Team
-Group 7
+🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) · 💻 [GitHub](https://github.com/shadot-Riyad)
